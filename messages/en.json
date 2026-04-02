@@ -1,0 +1,22 @@
+{
+  "nav": {
+    "home": "Home",
+    "myths": "Myths",
+    "physics": "The physics",
+    "evidence": "Evidence",
+    "conspiracy": "The conspiracy"
+  },
+  "hero": {
+    "title": "We went to the Moon.",
+    "subtitle": "And we have the proof to show it.",
+    "cta": "See the evidence"
+  },
+  "myths": {
+    "title": "The most common myths",
+    "subtitle": "Every theory has an answer backed by science and real data."
+  },
+  "footer": {
+    "madeWith": "Made with evidence, not faith.",
+    "sources": "Sources"
+  }
+}

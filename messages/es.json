@@ -1,0 +1,22 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "myths": "Mitos",
+    "physics": "La física",
+    "evidence": "Evidencia",
+    "conspiracy": "La conspiración"
+  },
+  "hero": {
+    "title": "Fuimos a la Luna.",
+    "subtitle": "Y tenemos las pruebas para demostrarlo.",
+    "cta": "Ver la evidencia"
+  },
+  "myths": {
+    "title": "Los mitos más comunes",
+    "subtitle": "Cada teoría tiene una respuesta basada en ciencia y datos reales."
+  },
+  "footer": {
+    "madeWith": "Hecho con evidencia, no con fe.",
+    "sources": "Fuentes"
+  }
+}
