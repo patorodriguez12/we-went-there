@@ -4,7 +4,10 @@
     "myths": "Mitos",
     "physics": "La física",
     "evidence": "Evidencia",
-    "conspiracy": "La conspiración"
+    "conspiracy": "La conspiración",
+    "sources": "Fuentes",
+    "declassified": "DESCLASIFICADO",
+    "missionActive": "Misión activa"
   },
   "hero": {
     "title": "Fuimos a la Luna.",

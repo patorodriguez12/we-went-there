@@ -4,7 +4,10 @@
     "myths": "Myths",
     "physics": "The physics",
     "evidence": "Evidence",
-    "conspiracy": "The conspiracy"
+    "conspiracy": "The conspiracy",
+    "sources": "Sources",
+    "declassified": "DECLASSIFIED",
+    "missionActive": "Mission active"
   },
   "hero": {
     "title": "We went to the Moon.",

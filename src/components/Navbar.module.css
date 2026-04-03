@@ -1,0 +1,52 @@
+.scanline {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(255, 255, 255, 0.012) 2px,
+    rgba(255, 255, 255, 0.012) 4px
+  );
+  pointer-events: none;
+}
+
+.bottomLine {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(120, 160, 255, 0.3) 30%,
+    rgba(120, 160, 255, 0.3) 70%,
+    transparent
+  );
+}
+
+.orbit {
+  position: absolute;
+  inset: -4px;
+  border: 1px dashed rgba(150, 180, 255, 0.25);
+  border-radius: 50%;
+  animation: spin 12s linear infinite;
+}
+
+.orbitDot {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #7ab4ff;
+  border-radius: 50%;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
