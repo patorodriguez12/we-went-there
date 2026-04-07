@@ -1,12 +1,9 @@
-import { useTranslations } from "next-intl";
+import Hero from "@/components/Hero";
 
 export default function HomePage() {
-  const t = useTranslations("hero");
-
   return (
     <main>
-      <h1>{t("title")}</h1>
-      <p>{t("subtitle")}</p>
+      <Hero />
     </main>
   );
 }

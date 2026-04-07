@@ -10,9 +10,18 @@
     "missionActive": "Misión activa"
   },
   "hero": {
-    "title": "Fuimos a la Luna.",
+    "missionId": "Apollo 11 · 20 Jul 1969 · 20:17 UTC",
+    "titleLine1": "Fuimos",
+    "titleLine2": "a la",
+    "titleLine3": "Luna.",
     "subtitle": "Y tenemos las pruebas para demostrarlo.",
-    "cta": "Ver la evidencia"
+    "subtitleJoke": "Aunque no te lo crean en el grupo de WhatsApp.",
+    "cta": "Ver la evidencia",
+    "ctaMyths": "Desmentir conspiraciones",
+    "statKm": "km recorridos",
+    "statHours": "hs en la superficie",
+    "statPeople": "personas involucradas",
+    "statConspiracies": "conspiraciones reales"
   },
   "myths": {
     "title": "Los mitos más comunes",

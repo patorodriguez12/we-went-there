@@ -10,9 +10,18 @@
     "missionActive": "Mission active"
   },
   "hero": {
-    "title": "We went to the Moon.",
+    "missionId": "Apollo 11 · Jul 20 1969 · 20:17 UTC",
+    "titleLine1": "We",
+    "titleLine2": "went",
+    "titleLine3": "there.",
     "subtitle": "And we have the proof to show it.",
-    "cta": "See the evidence"
+    "subtitleJoke": "Even if your uncle still doesn't believe it.",
+    "cta": "See the evidence",
+    "ctaMyths": "Debunk conspiracies",
+    "statKm": "km traveled",
+    "statHours": "hrs on the surface",
+    "statPeople": "people involved",
+    "statConspiracies": "real conspiracies"
   },
   "myths": {
     "title": "The most common myths",
