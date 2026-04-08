@@ -1,0 +1,135 @@
+.section {
+  background: #060a12;
+  padding: 6rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(120, 160, 255, 0.25) 30%,
+    rgba(120, 160, 255, 0.25) 70%,
+    transparent
+  );
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.statCard {
+  background: rgba(8, 12, 24, 0.9);
+  padding: 1.75rem 1.5rem;
+  position: relative;
+  transition: background 0.2s;
+}
+.statCard:hover {
+  background: rgba(15, 22, 40, 0.95);
+}
+
+.statTag {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.timeline {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.timelineRow {
+  display: grid;
+  grid-template-columns: 160px 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  transition: background 0.15s;
+}
+.timelineRow:hover {
+  background: rgba(120, 160, 255, 0.03);
+}
+.timelineRow:last-child {
+  border-bottom: none;
+}
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.dataBlock {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dataBlockHeader {
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0.85rem 1.25rem;
+}
+
+.crewRow,
+.freqRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+.crewRow:last-child,
+.freqRow:last-child {
+  border-bottom: none;
+}
+
+.crewAvatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(150, 180, 255, 0.2);
+  background: rgba(120, 160, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.freqBarWrap {
+  width: 80px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.freqBar {
+  height: 100%;
+  background: rgba(120, 160, 255, 0.4);
+  border-radius: 2px;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+  font-size: 18px !important;
+  color: rgba(255, 100, 100, 0.7) !important;
+}

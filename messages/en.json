@@ -30,5 +30,62 @@
   "footer": {
     "madeWith": "Made with evidence, not faith.",
     "sources": "Sources"
+  },
+  "Following objects needs to be translated": {},
+  "mission": {
+    "sourceLabel": "Datos verificados · NASA Archives",
+    "title": "La misión",
+    "titleAccent": "en números",
+    "description": "Telemetría real. Fechas reales. Sin edición.",
+    "verified": "verificado",
+    "debunked": "refutado",
+    "timelineTitle": "Cronología de la misión",
+    "crewTitle": "Tripulación · Apollo 11",
+    "radioTitle": "Frecuencias de radio · Señales registradas",
+    "stat": {
+      "distance": {
+        "label": "Distancia total",
+        "sub": "kilómetros recorridos\nida y vuelta"
+      },
+      "surface": {
+        "label": "Tiempo en superficie",
+        "sub": "Armstrong y Aldrin\nen Mare Tranquillitatis"
+      },
+      "samples": {
+        "label": "Muestras recolectadas",
+        "sub": "rocas y suelo lunar\nanalizadas en 6 países"
+      },
+      "conspiracies": {
+        "label": "Conspiraciones probadas",
+        "sub": "en 55 años nadie\npudo probar nada"
+      }
+    },
+    "timeline": {
+      "launch": "Despegue desde Kennedy Space Center, Pad 39A",
+      "orbit": "Inserción en órbita lunar — 110 km de altitud",
+      "landing": "El Eagle aluniza en Mare Tranquillitatis",
+      "moonwalk": "Armstrong pisa la Luna — 600M de personas lo ven en vivo",
+      "return": "Módulo de comando ameriza en el Pacífico"
+    },
+    "badge": {
+      "launch": "Lanzamiento",
+      "orbit": "Órbita lunar",
+      "landing": "Alunizaje",
+      "moonwalk": "Caminata lunar",
+      "return": "Regreso",
+      "surface": "Superficie"
+    },
+    "crew": {
+      "armstrong": "Neil Armstrong",
+      "aldrin": "Buzz Aldrin",
+      "collins": "Michael Collins"
+    },
+    "radio": {
+      "uplink": "Uplink voz (Tierra → Luna)",
+      "downlink": "Downlink voz (Luna → Tierra)",
+      "telemetry": "Telemetría",
+      "delayReal": "Delay señal registrado",
+      "delayExp": "Delay esperado (física)"
+    }
   }
 }
