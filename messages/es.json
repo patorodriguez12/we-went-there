@@ -86,5 +86,96 @@
       "delayReal": "Delay señal registrado",
       "delayExp": "Delay esperado (física)"
     }
+  },
+  "myths": {
+    "sectionLabel": "Archivo de conspiraciones · Todos refutados",
+    "title": "Los mitos",
+    "titleAccent": "más comunes",
+    "description": "Cada teoría tiene una respuesta. Basada en ciencia, datos y sentido común.",
+    "debunked": "refutado",
+    "ridiculousness": "ridiculez",
+    "theySay": "ellos dicen",
+    "reality": "la realidad",
+    "source": "fuente",
+    "footerNote": "// ninguna de estas teorías sobrevivió el contacto con la evidencia",
+    "filter": {
+      "all": "todos",
+      "physics": "física",
+      "photos": "fotos",
+      "technology": "tecnología",
+      "people": "personas"
+    },
+    "category": {
+      "physics": "física",
+      "photos": "fotos",
+      "technology": "tecnología",
+      "people": "personas"
+    },
+    "myth": {
+      "flag": {
+        "claim": "La bandera ondeaba, no hay viento en la Luna",
+        "full": "En el video se ve claramente cómo la bandera se mueve. Si no hay atmósfera, ¿cómo explicás eso? Obviamente fue filmado en un estudio.",
+        "refutation": "La bandera tenía una varilla horizontal en el borde superior precisamente para que se vea extendida en el vacío. El movimiento que se observa es inercia: Armstrong la estaba clavando en el suelo y la bandera oscila porque no hay aire que la frene. En el vacío, ese movimiento dura más — exactamente lo opuesto a lo que esperarías en un estudio con aire.",
+        "level": 2,
+        "sourceName": "NASA Technical Report — Flag deployment",
+        "sourceUrl": "https://www.nasa.gov/history/alsj/a11/a11.landing.html"
+      },
+      "shadows": {
+        "claim": "Las sombras van en distintas direcciones, había múltiples fuentes de luz",
+        "full": "Si la única fuente de luz era el Sol, todas las sombras deberían ser paralelas. Las sombras divergentes prueban que había reflectores de estudio.",
+        "refutation": "Las sombras divergentes son un efecto de perspectiva completamente normal en terreno irregular. Ocurre lo mismo en la Tierra: fotografiá postes en una colina y las sombras parecerán ir en distintas direcciones. Además, la luz reflejada por el suelo lunar (muy reflectivo) y por el traje de los astronautas actúa como luz de relleno natural.",
+        "level": 3,
+        "sourceName": "Skeptoid — Apollo Moon Photo Anomalies",
+        "sourceUrl": "https://skeptoid.com/episodes/4199"
+      },
+      "radiation": {
+        "claim": "El cinturón de Van Allen los habría matado",
+        "full": "Los cinturones de Van Allen son zonas de radiación intensa. Ningún ser humano podría atravesarlos y sobrevivir. La NASA lo sabía y por eso nunca fueron.",
+        "refutation": "La trayectoria del Apollo 11 fue diseñada para atravesar los cinturones en los sectores de menor densidad y a máxima velocidad — tardaron menos de 30 minutos en cruzarlos. La dosis total de radiación recibida por la tripulación fue de aproximadamente 18 rad, comparable a algunas exposiciones médicas. Mortal habría sido quedarse quietos ahí.",
+        "level": 4,
+        "sourceName": "NASA — Radiation and the Apollo Missions",
+        "sourceUrl": "https://srag.jsc.nasa.gov/Publications/TM104782/tm104782.htm"
+      },
+      "photos": {
+        "claim": "Las fotos son perfectas, ningún amateur sacaría fotos así",
+        "full": "Las fotos del Apollo son demasiado buenas. Sin visor, con trajes voluminosos, en condiciones extremas — es imposible que salieran tan bien. Las sacó un fotógrafo profesional en un estudio.",
+        "refutation": "De las miles de fotos tomadas, muchas salieron mal — mal encuadradas, sobreexpuestas, movidas. La NASA publicó todo el archivo, incluyendo las malas. Las buenas que circulan son una selección de décadas de curaduría. Además, la exposición fue precalculada para las condiciones lunares y las cámaras Hasselblad tenían configuraciones fijas.",
+        "level": 3,
+        "sourceName": "Project Apollo Archive — NASA",
+        "sourceUrl": "https://www.flickr.com/photos/projectapolloarchive/"
+      },
+      "delay": {
+        "claim": "No existía tecnología para transmitir video desde la Luna en 1969",
+        "full": "En 1969 no había forma de transmitir señal de video en tiempo real desde 384,000 km de distancia. La transmisión en vivo fue una producción de Hollywood.",
+        "refutation": "La señal de radio viaja a la velocidad de la luz. A 384,400 km de distancia, el delay esperado es exactamente 1.28 segundos — y eso es lo que se observa en todas las grabaciones. Tres estaciones en tierra (Goldstone, Honeysuckle Creek y Parkes) recibieron la señal de forma independiente y simultánea. Coordinar una fake con tres países distintos habría sido más difícil que ir a la Luna.",
+        "level": 4,
+        "sourceName": "The Dish — Parkes Observatory Records",
+        "sourceUrl": "https://www.parkes.atnf.csiro.au/apollo11/"
+      },
+      "kubrick": {
+        "claim": "Stanley Kubrick filmó el alunizaje en un estudio",
+        "full": "Kubrick acababa de dirigir 2001: Odisea en el Espacio, que demostraba que se podía simular el espacio en cine. La NASA lo contrató para filmar el alunizaje falso.",
+        "refutation": "Esta teoría es irónicamente la más entretenida. El problema: 2001 se filmó con trucos ópticos que se ven geniales en cine pero son obviamente falsos al microscopio técnico. El polvo lunar, los movimientos en baja gravedad, las sombras sin atmósfera — nada de eso era reproducible con la tecnología cinematográfica de 1969. Kubrick además lo habría contado: era notoriamente imposible de controlar.",
+        "level": 5,
+        "sourceName": "Room 237 debunked — The Shining conspiracy",
+        "sourceUrl": "https://skeptoid.com/episodes/4film"
+      },
+      "retroreflector": {
+        "claim": "No hay ninguna prueba física de que fueron",
+        "full": "No existe ninguna evidencia física independiente de que el Apollo 11 llegó a la Luna. Solo tenemos la palabra de la NASA.",
+        "refutation": "Los astronautas dejaron tres retroreflectores láser en la superficie lunar. Hoy, cualquier observatorio con un láser suficientemente potente puede apuntar a esas coordenadas exactas y recibir el reflejo. Lo hacen regularmente el Observatorio Apache Point (EEUU), el OCA (Francia) y el MLRO (Italia), entre otros. No son de la NASA. Los datos son públicos.",
+        "level": 5,
+        "sourceName": "Apache Point Observatory Lunar Laser-Ranging Operation",
+        "sourceUrl": "https://www.nist.gov/topics/physics/laser-ranging-moon"
+      },
+      "secret": {
+        "claim": "400,000 personas no pueden guardar un secreto",
+        "full": "Si el alunizaje fue falso, demasiada gente lo sabría. Alguien habría hablado en 55 años.",
+        "refutation": "Exactamente. Y esto es el argumento más devastador contra la conspiración, no a favor. El físico David Grimes calculó en 2016 que una conspiración de esa escala habría sido expuesta en menos de 4 años con probabilidad del 95%. En 55 años, con 400,000 personas involucradas, el silencio absoluto es estadísticamente imposible si hubiera algo que ocultar. El silencio no prueba el secreto — prueba que no hay nada que ocultar.",
+        "level": 5,
+        "sourceName": "Grimes, D.R. (2016) — PLOS ONE",
+        "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0147905"
+      }
+    }
   }
 }
