@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import type { Myth } from "@/data/myths";
+import { myths } from '@/data/myths';
 import styles from "./Myths.module.css";
 
 const categoryColors = {
